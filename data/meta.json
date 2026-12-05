@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04",
-  "domains": 78940,
-  "servers": 455,
+  "updated": "2026-12-05",
+  "domains": 78942,
+  "servers": 456,
   "sources": [
     {
       "id": "disposable-email-domains",
@@ -25,7 +25,7 @@
       "id": "fakefilter",
       "home": "https://github.com/7c/fakefilter",
       "license": "BSD-3-Clause",
-      "count": 10623
+      "count": 10619
     },
     {
       "id": "burner-email-providers",
@@ -37,20 +37,20 @@
   "tests": {
     "falseAlarms": {
       "about": "Popular websites (Tranco list) flagged by the mail-server check; never seen in training",
-      "flagged": 22,
-      "tested": 7227
+      "flagged": 31,
+      "tested": 7182
     },
     "backtest": {
       "about": "Domains the main list added in the last 30 days that last month's data would already have flagged",
-      "since": "2026-11-04",
-      "added": 405,
-      "withMail": 378,
-      "caught": 263
+      "since": "2026-11-05",
+      "added": 385,
+      "withMail": 357,
+      "caught": 243
     },
     "mainListNoMail": {
       "about": "Domains on the main list that can no longer receive mail (no MX record)",
-      "count": 3233,
-      "of": 10387
+      "count": 3241,
+      "of": 10397
     }
   }
 }
