@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-19",
-  "domains": 80048,
-  "servers": 470,
+  "updated": "2026-12-20",
+  "domains": 80021,
+  "servers": 467,
   "sources": [
     {
       "id": "disposable-email-domains",
@@ -37,20 +37,20 @@
   "tests": {
     "falseAlarms": {
       "about": "Popular websites (Tranco list) flagged by the mail-server check; never seen in training",
-      "flagged": 14,
-      "tested": 7234
+      "flagged": 20,
+      "tested": 7220
     },
     "backtest": {
       "about": "Domains the main list added in the last 30 days that last month's data would already have flagged",
-      "since": "2026-11-19",
-      "added": 1358,
-      "withMail": 1297,
-      "caught": 1252
+      "since": "2026-11-20",
+      "added": 1357,
+      "withMail": 1294,
+      "caught": 1250
     },
     "mainListNoMail": {
       "about": "Domains on the main list that can no longer receive mail (no MX record)",
-      "count": 3420,
-      "of": 11643
+      "count": 3437,
+      "of": 11642
     }
   }
 }
